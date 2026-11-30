@@ -242,7 +242,42 @@ export default async function MarketReportDetailPage({
       >
         <div className="mx-auto max-w-3xl space-y-5 text-base leading-relaxed text-muted-foreground text-pretty">
           <p>{report.summary}</p>
-          {report.slug === "scc-detached-homes-november-22-2026" ? (
+          {report.slug === "scc-detached-homes-november-29-2026" ? (
+            <>
+              <p>
+                Thanksgiving week kept inventory sliding: active detached
+                listings fell to 595 (−55 from Nov. 22’s 650), while pendings
+                jumped to 96 (+22). Thinner supply with a pending rebound is the
+                classic late-November pattern — well-priced homes can still move
+                even as showings slow for the holiday.
+              </p>
+              <p>
+                Listing cuts were broad: Willow Glen (−12 to 76), Central San Jose
+                (−10 to 67), Los Gatos / Monte Sereno (−8 to 40), and Sunnyvale
+                (−7 to 46) led the inventory drop. On the demand side, Central San
+                Jose pendings rose 5 → 9, Los Gatos / Monte Sereno 3 → 5, and Los
+                Altos Hills finally posted a pending (0 → 1) after weeks at zero.
+                Cambrian cooled hard (pendings 12 → 1), Mountain View eased 6 → 2,
+                and Willow Glen’s prior-week surge pulled back 10 → 6. Los Altos
+                reported 51 pendings versus 4 last week — an extreme reading that
+                dominates the county pending total; treat that pocket carefully
+                against the source feed if you’re underwriting a specific street.
+              </p>
+              <p>
+                On the Nov. 1 snapshot, months of inventory stayed tightest in
+                Los Altos (0.5), Palo Alto (0.6), and Mountain View (0.7). Higher
+                MOI pockets like Central San Jose (3.0) and Saratoga (2.1) still
+                leave more room to negotiate when pricing matches current comps.
+              </p>
+              <p>
+                For sellers: actives are down another 55 — presentation and
+                realistic launch pricing matter more as year-end traffic softens.
+                For buyers: watch Central San Jose and Los Gatos / Monte Sereno for
+                renewed pending heat, and use the thinner inventory window to
+                compare price-reduced listings before spring competition returns.
+              </p>
+            </>
+          ) : report.slug === "scc-detached-homes-november-22-2026" ? (
             <>
               <p>
                 Holiday inventory kept thinning hard: active detached listings

@@ -46,6 +46,10 @@ const hubs = [
     links: [
       { label: "All market reports", href: "/market-reports" },
       {
+        label: "Nov 29 SCC detached market report",
+        href: "/market-reports/scc-detached-homes-november-29-2026",
+      },
+      {
         label: "Nov 22 SCC detached market report",
         href: "/market-reports/scc-detached-homes-november-22-2026",
       },
