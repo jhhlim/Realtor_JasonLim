@@ -5,6 +5,132 @@ const cover = (id: string) =>
 
 export const mockBlogPosts: BlogPost[] = [
   {
+    slug: "beyond-zillow-hidden-inventory-changing-landscape-december-2026",
+    title:
+      "Beyond Zillow: Hidden Inventory & the Changing Landscape of Real Estate",
+    excerpt:
+      "Happy December — Private Exclusives, Coming Soon, Compass 3-phase marketing, OriginPoint pledged-securities and pre-IPO financing ideas, Zillow AI tradeoffs, and why Silicon Valley buyers shouldn’t wait for everything to hit Zillow first.",
+    content: `Happy December!
+
+The real estate industry is undergoing a major transformation. From exclusive listings and evolving MLS standards to innovative mortgage programs and artificial intelligence, the way we buy and sell homes is changing. Here are some of the biggest developments worth watching as we head into 2027.
+
+A $550 million home you probably never saw listed
+
+Earlier this year, Bloomberg revealed what has been reported as the most expensive residential transaction in history. Located in Monaco’s exclusive Mareterra waterfront development, the extraordinary residence was purchased by billionaire Rinat Akhmetov for approximately $554 million.
+
+The property features:
+
+- Approximately 27,000 square feet
+- Five floors and 21 rooms
+- Private swimming pool and jacuzzi
+- Panoramic Mediterranean views
+- At least eight parking spaces
+
+The transaction was finalized in 2024, but its extraordinary purchase price only became widely known in 2026. The takeaway? Not every desirable property is discovered through traditional public real estate websites. Even here in Silicon Valley, there are opportunities to discover homes before they reach the broader market.
+
+Hidden inventory: what are you missing?
+
+If you’re searching exclusively on Zillow, you may not be seeing every available real estate opportunity. Through Compass, I can help buyers discover Private Exclusives, Coming Soon listings, and other early-stage opportunities that may not yet appear across traditional real estate websites.
+
+Compass’ partnership with Redfin is also expanding the visibility of Coming Soon properties, bringing more inventory to buyers while giving homeowners greater flexibility.
+
+Compass’ 3-phased marketing strategy
+
+Homeowners have more choices in how they introduce their properties to the market.
+
+- Phase 1 — Compass Private Exclusive: Introduce your property through agent networks, gather early feedback, maintain greater privacy, and evaluate pricing before a broader launch.
+- Phase 2 — Compass Coming Soon: Expand exposure through Compass.com and Redfin.com, reaching a potential audience of about 60 million buyers without displaying traditional public days-on-market and price-reduction history.
+- Phase 3 — Full public launch: Launch your property through the MLS and broader real estate websites, using early market feedback to refine your pricing and marketing strategy.
+
+Not every seller needs all three phases. The right approach depends on your goals, timeline, property, and applicable MLS rules. Explore more on my Sell page at /sell.
+
+Open real estate: an industry in transition
+
+The real estate industry is experiencing a broader discussion around open competition, homeowner choice, MLS regulations, and how property listings are distributed. Traditional listing practices are being challenged by new marketing models, brokerage partnerships, and emerging technology.
+
+For sellers, this could mean greater flexibility in how and when they market their homes. For buyers, searching across multiple platforms and agent networks may become increasingly important. While selective marketing can provide privacy and flexibility, broad public exposure can also attract more competing buyers. Understanding these tradeoffs is essential.
+
+December economic update
+
+Highlights from today’s OriginPoint presentation at our Compass Silicon Valley sales meeting:
+
+- 10-year Treasury yield: approximately 4.91%
+- Q3 GDP growth: 4.3% annualized
+- Core PCE inflation: 3.3% annually
+- Unemployment: 4.1%
+- NASDAQ: down approximately 7.6% over the month leading up to November 27
+
+Stock market volatility and elevated mortgage rates continue to present challenges, but innovative financing solutions may create opportunities for qualified buyers.
+
+Buy a home without selling your valuable stocks
+
+Are you holding technology stocks that you believe have significant long-term growth potential? You may not need to liquidate as much of your investment portfolio to purchase your next home.
+
+Our mortgage lending partner, OriginPoint, recently shared a successful financing example in Sunnyvale:
+
+- Purchase price: $2,750,000
+- Original down payment requirement: 30%
+- Final down payment: 25%
+- Cash down payment reduction: $137,500
+
+By pledging a portion of their eligible securities through a broker, the buyer was able to reduce their required cash down payment. Their RSU income was also used to qualify. This could be particularly relevant for Silicon Valley professionals who want to retain their investments while pursuing homeownership.
+
+Holding pre-IPO shares? You may have more buying power than you think
+
+With increasing interest in potential technology IPOs, including AI companies such as Anthropic, many employees are holding valuable private-company equity. OriginPoint now offers a financing option that may allow eligible vested pre-IPO shares to supplement qualifying income through an asset depletion calculation.
+
+Program highlights:
+
+- Minimum credit score of 680
+- 30% down payment
+- Loan amounts up to $30 million
+- Eligible vested private-company shares considered toward qualifying income
+
+You may not have to wait until your company goes public to explore purchasing a home. I’d be happy to introduce you to our Senior Vice President of Mortgage Lending at OriginPoint to determine whether your assets qualify.
+
+Zillow’s new AI: “Tradeoffs to Consider”
+
+Artificial intelligence is also changing how buyers evaluate homes. Zillow’s new AI Mode can generate observations about potential property tradeoffs, including maintenance expenses, HOA fees, swimming pools, and the age of major home systems.
+
+While this technology can help buyers ask better questions, AI doesn’t physically inspect a property or necessarily know about every improvement a homeowner has made. For sellers, accurate property descriptions, documented renovations, inspections, and thoughtful marketing are becoming increasingly important.
+
+With my background in technology and real estate, I believe AI is a powerful tool — but it works best alongside professional guidance, verified property information, and local market expertise. Buyers reviewing disclosures can also start at /disclosure-review.
+
+Get ahead of the 2027 housing market
+
+Whether you’re looking for hidden inventory, exploring ways to finance a home without liquidating your investments, or considering selling your property next year, now is a great time to start planning.
+
+Don’t wait until your dream home appears on Zillow to begin your search. Contact me to explore Compass Exclusives, Coming Soon properties, financing strategies, or a personalized marketing plan for your home.
+
+Wishing you and your family a wonderful holiday season!
+
+Jason Lim | REALTOR®
+Compass | Silicon Valley
+DRE #02444964
+📱 (510) 480-7191
+jason.lim@compass.com
+🌐 jasonlimrealty.com
+
+Mortgage programs are subject to eligibility, underwriting, asset approval, and availability. Pledged securities carry market-related risks. Economic figures and financing examples are from OriginPoint’s December 1 presentation. Buyers are free to choose their own lender. This is general information, not investment, tax, or legal advice.`,
+    category: "Bay Area",
+    coverImage: cover("photo-1560518883-ce09059eeffa"),
+    publishedAt: "2026-12-01",
+    readingMinutes: 6,
+    tags: [
+      "newsletter",
+      "compass",
+      "private exclusive",
+      "coming soon",
+      "hidden inventory",
+      "originpoint",
+      "pre-ipo",
+      "ai",
+      "zillow",
+      "silicon valley",
+      "december 2026",
+    ],
+  },
+  {
     slug: "thanksgiving-weekend-bay-area-outings-and-year-end-buying-2026",
     title:
       "Happy Thanksgiving — Bay Area Holiday Outings & Could a New Home Be This Year’s Biggest Gift?",

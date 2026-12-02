@@ -92,6 +92,10 @@ const hubs = [
     links: [
       { label: "Insights", href: "/blog" },
       {
+        label: "Beyond Zillow: hidden inventory (Dec 1 newsletter)",
+        href: "/blog/beyond-zillow-hidden-inventory-changing-landscape-december-2026",
+      },
+      {
         label: "Thanksgiving weekend outings + year-end buying (Nov 27)",
         href: "/blog/thanksgiving-weekend-bay-area-outings-and-year-end-buying-2026",
       },
