@@ -295,7 +295,7 @@ export const siteConfig = {
     },
     marketReport: {
       label: "See Market Report",
-      href: "/market-reports/scc-detached-homes-november-29-2026",
+      href: "/market-reports/compass-silicon-valley-overbids-november-2026",
     },
     subscribe: {
       label: "Subscribe to Market Updates",

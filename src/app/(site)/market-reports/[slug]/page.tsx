@@ -242,7 +242,54 @@ export default async function MarketReportDetailPage({
       >
         <div className="mx-auto max-w-3xl space-y-5 text-base leading-relaxed text-muted-foreground text-pretty">
           <p>{report.summary}</p>
-          {report.slug === "scc-detached-homes-november-29-2026" ? (
+          {report.slug === "compass-silicon-valley-overbids-november-2026" ? (
+            <>
+              <p>
+                As we wind down toward the year-end holiday season, Silicon
+                Valley’s housing market continues to maintain a strong pace of
+                activity. In November, at least 22 homes closed for $200,000 or
+                more above asking — including 14 that sold for $400,000 or more
+                over list. Multiple offers remain the norm when properties are
+                priced accordingly. Atherton alone had at least three homes sell
+                for $1 million to $2.6 million above asking last month.
+              </p>
+              <p>
+                Sunnyvale led the bidding-war volume: 14 offers on N Frances
+                (+$602K), 12 on Summit Court (+$602K), and 9-offer contests on
+                Iris (+$511K) and Lachine (+$691K). Other Sunnyvale closes cleared
+                well above ask on Susan, Polk, Hanover, Bluebonnet, Sumac, and
+                more. Cupertino / West San Jose stayed hot — Clay Street drew 9
+                offers and closed nearly $900K over list; Meadowview (8), Shelly
+                (6), and Wunderlich (5) also posted large overasks. Saratoga
+                added Stewart (+$212K) and Mallory (+$515K).
+              </p>
+              <p>
+                Looking ahead, markets will watch the much-discussed December Fed
+                rate decision and how any move reshapes payment math for Silicon
+                Valley buyers. Rates matter — but November’s tape still said the
+                right house, launched at a price that invites competition, can
+                draw a pile of offers into year-end.
+              </p>
+              <p>
+                For buyers: if you’re writing into Sunnyvale, Cupertino, or
+                Atherton-style competition, get lender letters tight and decide
+                escalation / appraisal-gap comfort before you offer. For sellers:
+                launch pricing that invites traffic still outperforms testing the
+                high — first-two-week presentation decides whether you get one
+                offer or fourteen.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2">
+                <Button asChild variant="accent">
+                  <Link href="/contact">Talk with Jason</Link>
+                </Button>
+                <Button asChild variant="outline">
+                  <Link href={siteConfig.cta.valuation.href}>
+                    Request a Personalized Home Valuation
+                  </Link>
+                </Button>
+              </div>
+            </>
+          ) : report.slug === "scc-detached-homes-november-29-2026" ? (
             <>
               <p>
                 Thanksgiving week kept inventory sliding: active detached

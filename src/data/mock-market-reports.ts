@@ -2,6 +2,89 @@ import type { MarketReport } from "@/types";
 
 export const mockMarketReports: MarketReport[] = [
   {
+    id: "mr-2026-12-01-sv-overbids-november",
+    title:
+      "Compass Silicon Valley — November Bidding Wars & Overbids Into Year-End",
+    slug: "compass-silicon-valley-overbids-november-2026",
+    summary:
+      "As Silicon Valley winds down toward the holidays, November still delivered multi-offer piles and six-figure overasks. At least 22 homes closed $200K+ over list — including 14 at $400K+ over ask. Atherton posted three seven-figure overbids. Multiple offers remain the norm when properties are priced to draw traffic.",
+    publishedAt: "2026-12-01",
+    region: "Silicon Valley",
+    stats: [
+      { label: "Homes $200K+ over ask", value: "22+", change: "November" },
+      { label: "Of those, $400K+ over", value: "14+", change: "November" },
+      { label: "Top offer count", value: "14", change: "204 N Frances, Sunnyvale" },
+      {
+        label: "Largest $ overbid (list)",
+        value: "+$2.66M",
+        change: "265 Atherton Ave",
+      },
+    ],
+    highlightsTitle: "Bidding-war & overbid snapshots (with offer counts)",
+    highlights: [
+      {
+        title: "14 offers — 204 N Frances Street, Sunnyvale",
+        detail: "Listed $998,000 · Sold $1,600,000 (+$602,000)",
+      },
+      {
+        title: "12 offers — 848 Summit Court, Sunnyvale",
+        detail: "Listed $3,488,000 · Sold $4,090,000 (+$602,000)",
+      },
+      {
+        title: "9 offers — 789 Iris Avenue, Sunnyvale",
+        detail: "Listed $1,889,000 · Sold $2,400,000 (+$511,000)",
+      },
+      {
+        title: "9 offers — 1656 Lachine Drive, Sunnyvale",
+        detail: "Listed $2,698,000 · Sold $3,388,888 (+$690,888)",
+      },
+      {
+        title: "9 offers — 20387 Clay Street, Cupertino",
+        detail: "Listed $3,990,000 · Sold $4,880,000 (+$890,000)",
+      },
+      {
+        title: "8 offers — 21905 Meadowview Lane, Cupertino",
+        detail: "Listed $3,088,000 · Sold $3,555,000 (+$467,000)",
+      },
+      {
+        title: "7 offers — 1256 Susan Way, Sunnyvale",
+        detail: "Listed $1,898,000 · Sold $2,310,000 (+$412,000)",
+      },
+      {
+        title: "6 offers — 20658 Shelly Drive, Cupertino",
+        detail: "Listed $3,198,000 · Sold $3,655,000 (+$457,000)",
+      },
+      {
+        title: "5 offers — 884 Hanover Avenue, Sunnyvale",
+        detail: "Listed $3,488,000 · Sold $4,025,000 (+$537,000)",
+      },
+      {
+        title: "5 offers — 1109 Wunderlich Drive, West San Jose",
+        detail: "Listed $2,999,888 · Sold $3,450,000 (+$450,112)",
+      },
+      {
+        title: "Sunnyvale overbids (additional closes)",
+        detail:
+          "758 Holbrook +$312K · 1117 Clydebank +$261K · 1181 Blazingwood +$220K · 1092 Polk +$477K · 883 Roble +$282K · 1003 Bluebonnet +$452K · 1017 Sumac +$362K",
+      },
+      {
+        title: "Cupertino / West San Jose",
+        detail:
+          "906 Liberty +$419K · 1342 Oak Knoll +$201K · 5012 Lassen +$303K — plus Clay, Meadowview, Shelly, and Wunderlich above",
+      },
+      {
+        title: "Saratoga",
+        detail:
+          "13158 Stewart Court +$212K · 19986 Mallory Court +$515K",
+      },
+      {
+        title: "Atherton — seven-figure overasks",
+        detail:
+          "27 Catalpa +$2.066M · 172 Encinal +$1.10M · 265 Atherton Avenue +$2.664M",
+      },
+    ],
+  },
+  {
     id: "mr-2026-11-29-scc-detached",
     title: "Santa Clara County Detached Homes — November 29, 2026",
     slug: "scc-detached-homes-november-29-2026",
