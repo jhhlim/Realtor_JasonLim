@@ -2,12 +2,24 @@ import type { ReactNode } from "react";
 
 type Block =
   | { type: "p"; text: string }
-  | { type: "ul"; intro?: string; items: string[] };
+  | { type: "ul"; intro?: string; items: string[] }
+  | { type: "img"; src: string; alt: string };
 
 const BULLET_RE = /^\s*[•\-\*]\s+/;
+const IMAGE_RE = /^!\[([^\]]*)\]\(([^)]+)\)$/;
 
 function parseBlock(raw: string): Block {
-  const lines = raw
+  const trimmed = raw.trim();
+  const imageMatch = trimmed.match(IMAGE_RE);
+  if (imageMatch) {
+    return {
+      type: "img",
+      alt: imageMatch[1] ?? "",
+      src: imageMatch[2] ?? "",
+    };
+  }
+
+  const lines = trimmed
     .split("\n")
     .map((line) => line.trim())
     .filter(Boolean);
@@ -48,6 +60,27 @@ export function BlogContent({ content }: { content: string }) {
   return (
     <div className="space-y-5 text-base leading-relaxed text-foreground/90 sm:text-lg">
       {blocks.map((block, index) => {
+        if (block.type === "img") {
+          return (
+            <figure
+              key={`img-${index}`}
+              className="overflow-hidden rounded-2xl border border-border/70 bg-secondary"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={block.src}
+                alt={block.alt}
+                className="h-auto w-full"
+              />
+              {block.alt ? (
+                <figcaption className="px-3 py-2 text-xs text-muted-foreground">
+                  {block.alt}
+                </figcaption>
+              ) : null}
+            </figure>
+          );
+        }
+
         if (block.type === "p") {
           return <p key={`p-${index}`}>{block.text}</p>;
         }

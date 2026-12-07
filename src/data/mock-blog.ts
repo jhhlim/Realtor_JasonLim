@@ -5,6 +5,134 @@ const cover = (id: string) =>
 
 export const mockBlogPosts: BlogPost[] = [
   {
+    slug: "santa-clara-county-property-tax-prop-13-prop-19-december-2026",
+    title:
+      "Property Tax Reminder — Prop 13, Prop 8, Prop 19 & What Can Trigger Reassessment",
+    excerpt:
+      "Dec. 10 is the last day to pay the first Santa Clara County installment without penalties. Plus Prop 8 temporary reductions, why neighbors pay $2K vs $15K, Prop 19 inheritance rules, and August 2026 BOE guidance.",
+    content: `Happy Monday! I hope you are enjoying the holiday season!
+
+A friendly reminder that Thursday, December 10, 2026, is the last day to pay your first property tax installment without penalties.
+
+Property tax payment reminder
+
+- Late payments incur a 10% penalty.
+- Credit card payments are accepted but generally carry processing fees.
+- Electronic checks are typically free.
+- Continued nonpayment could eventually result in a tax-defaulted property sale.
+
+Pay your Santa Clara County property taxes through the county’s online payment portal.
+
+Has your home value dropped? (Prop 8)
+
+You may qualify for a temporary property tax reduction if your home’s market value falls below its assessed value. For Santa Clara County, the 2026 deadlines were:
+
+- August 8: Informal reassessment request
+- September 15: Formal assessment appeal
+
+The next annual valuation date is January 1, 2027. Review your assessment notice in June and confirm the new filing deadlines. If you need comparable sales to support your request, I’d be happy to help!
+
+Why do some homeowners pay only $2,000–$3,000 in property taxes?
+
+Under Proposition 13 (passed in 1978), a home’s base assessed value generally cannot increase by more than 2% annually, regardless of market appreciation, unless a qualifying reassessment occurs.
+
+Two neighbors with identical homes could pay dramatically different property taxes.
+
+- Longtime owner — purchased in 1980 for $100,000 · market value today $1.5M · annual base tax about $2,487
+- New buyer — purchased in 2026 for $1,500,000 · market value today $1.5M · annual base tax about $15,000
+
+That’s roughly a $12,513 annual difference — same market value, very different tax bills.
+
+![Longtime vs new homeowner property tax gap under Prop 13](/images/blog/property-tax-december-2026/prop-13-tax-gap.png)
+
+What can trigger reassessment?
+
+![What can trigger property tax reassessment in California](/images/blog/property-tax-december-2026/reassessment-triggers.png)
+
+- Purchasing a home — Yes
+- Inheriting a rental property — Generally yes
+- Inheriting a qualifying primary residence under Prop 19 — May be fully or partially excluded
+- Adding an ADU or expanding a home — Generally only the new construction
+- Transferring ownership between siblings — Generally yes, for the transferred portion
+- Transferring property between spouses — Generally no
+- Transferring into your own revocable living trust — Generally no
+- Routine repairs and maintenance — Generally no
+- Market value increasing by 20% — No, by itself
+
+Inheriting property? Know about Proposition 19
+
+Do your parents or grandparents own multiple California properties? Are you expecting to inherit real estate someday?
+
+Before February 2021, children could generally inherit their parents’ primary residence and qualifying additional properties while retaining their low property tax assessments, subject to applicable limits.
+
+Under Proposition 19:
+
+- The inherited home generally must have been the parent’s primary residence.
+- An eligible heir must move in and file for the homeowners’ exemption within one year.
+- Rental properties and second homes generally face reassessment.
+- The current exclusion threshold is the existing adjusted assessed value plus $1,044,586 through February 15, 2027.
+
+Example: A family owns three $1.5 million homes.
+
+- Primary residence: about $5,000 before and after (if it qualifies)
+- Rental #1: about $5,000 → $15,000
+- Rental #2: about $5,000 → $15,000
+- Annual total: about $15,000 → $35,000
+
+That’s potentially $20,000 more in annual property taxes.
+
+![Inheriting three California homes — Prop 19 property tax impact](/images/blog/property-tax-december-2026/prop-19-three-homes.png)
+
+August 2026 inheritance guidance
+
+The California Board of Equalization issued additional guidance on August 3, 2026. Families with multiple children, grandchildren, or jointly owned properties should be aware that:
+
+- Only one eligible sibling generally needs to occupy a jointly inherited family home.
+- Transfers between siblings may trigger partial reassessment.
+- Certain multifamily properties may qualify for multiple exclusions.
+- Grandchildren may qualify under limited circumstances.
+- There is no universal one-property-per-heir rule.
+
+However, having multiple heirs does not automatically protect multiple investment properties from reassessment. Read the August 2026 official guidance from the California Board of Equalization when you need the source details.
+
+Over 55 and considering downsizing?
+
+Proposition 19 expanded the former Proposition 60/90 benefits, allowing eligible homeowners aged 55 or older to transfer their existing property tax base anywhere in California, up to three times, subject to qualifying conditions and county-to-county rules.
+
+Could more homes come onto the market?
+
+As properties pass between generations, higher property taxes could encourage some heirs to sell — especially families who have kept homes in California for generations. Tax portability may also encourage longtime homeowners to downsize. Future changes to Proposition 13 or 19 could further influence housing inventory, although whether those changes will occur remains uncertain.
+
+If your family owns multiple properties, consider reviewing your estate plan with your county assessor, tax professional, or estate planning attorney. As always, I’m happy to help with your real estate questions, property valuations, buying, selling, or downsizing.
+
+Feel free to save this post or bookmark it for helpful tips about property tax.
+
+Have a wonderful week and happy holidays!
+
+Jason Lim
+REALTOR® | Compass
+DRE #02444964
+📱 (510) 480-7191
+🌐 jasonlimrealty.com
+
+Tax examples are illustrative, using a 1% base tax rate and excluding additional local assessments. This article is for educational purposes only — not legal or tax advice. Confirm payment deadlines, Prop 8 / Prop 19 eligibility, and assessment rules with Santa Clara County and your tax or estate professionals.`,
+    category: "Bay Area",
+    coverImage: "/images/blog/property-tax-december-2026/prop-13-tax-gap.png",
+    coverFit: "contain",
+    publishedAt: "2026-12-07",
+    readingMinutes: 6,
+    tags: [
+      "newsletter",
+      "property tax",
+      "proposition 13",
+      "proposition 19",
+      "proposition 8",
+      "santa clara county",
+      "inheritance",
+      "december 2026",
+    ],
+  },
+  {
     slug: "beyond-zillow-hidden-inventory-changing-landscape-december-2026",
     title:
       "Beyond Zillow: Hidden Inventory & the Changing Landscape of Real Estate",
