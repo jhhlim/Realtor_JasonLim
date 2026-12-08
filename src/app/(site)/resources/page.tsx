@@ -46,6 +46,10 @@ const hubs = [
     links: [
       { label: "All market reports", href: "/market-reports" },
       {
+        label: "Dec 6 SCC detached market report",
+        href: "/market-reports/scc-detached-homes-december-6-2026",
+      },
+      {
         label: "Nov Compass SV overbids & offer counts",
         href: "/market-reports/compass-silicon-valley-overbids-november-2026",
       },

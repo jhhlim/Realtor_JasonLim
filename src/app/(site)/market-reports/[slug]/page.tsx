@@ -242,7 +242,40 @@ export default async function MarketReportDetailPage({
       >
         <div className="mx-auto max-w-3xl space-y-5 text-base leading-relaxed text-muted-foreground text-pretty">
           <p>{report.summary}</p>
-          {report.slug === "compass-silicon-valley-overbids-november-2026" ? (
+          {report.slug === "scc-detached-homes-december-6-2026" ? (
+            <>
+              <p>
+                Early December kept supply sliding: active detached listings fell
+                to 522 (−73 from Nov. 29’s 595), while pendings cooled to 43 (−53
+                WoW). Thinner inventory with a holiday pending pullback is typical
+                — well-priced homes can still move, but countywide contract volume
+                eased after Thanksgiving week’s spike.
+              </p>
+              <p>
+                Listing cuts were led by Willow Glen (−23 to 53), Cambrian (−11 to
+                43), Central San Jose (−7 to 60), Los Altos (−7 to 15), and
+                Cupertino (−6 to 36). Saratoga was the rare listing add (+2 to 44).
+                On the demand side, Cambrian pendings rebounded 1 → 8, Santa Clara
+                jumped 1 → 6, and Willow Glen edged 6 → 7. Central San Jose stayed
+                busy at 8 pendings. Mountain View and Palo Alto both printed zero
+                pendings this week; Los Altos’ extreme Nov. 29 pending reading (51)
+                normalized back to 2.
+              </p>
+              <p>
+                On the Nov. 1 snapshot, months of inventory stayed tightest in Los
+                Altos (0.5), Palo Alto (0.6), and Mountain View (0.7). Higher MOI
+                pockets like Central San Jose (3.0) and Saratoga (2.1) still leave
+                more room to negotiate when pricing matches current comps.
+              </p>
+              <p>
+                For sellers: actives are down another 73 — presentation and
+                realistic launch pricing matter more as year-end traffic softens.
+                For buyers: watch pending heat in Cambrian, Central San Jose,
+                Willow Glen, and Santa Clara; Mountain View and Palo Alto look more
+                negotiable after this week’s zero-pending print.
+              </p>
+            </>
+          ) : report.slug === "compass-silicon-valley-overbids-november-2026" ? (
             <>
               <p>
                 As we wind down toward the year-end holiday season, Silicon
