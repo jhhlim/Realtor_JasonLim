@@ -5,6 +5,130 @@ const cover = (id: string) =>
 
 export const mockBlogPosts: BlogPost[] = [
   {
+    slug: "ai-infrastructure-luxury-real-estate-silicon-valley-future-december-2026",
+    title:
+      "From AI Infrastructure to Luxury Real Estate: A Glimpse Into Silicon Valley’s Future",
+    excerpt:
+      "AI Infra Summit in San Francisco, Atherton luxury homes, Rosewood Sand Hill, physical AI, and what the next wave of tech could mean for Bay Area housing into 2027.",
+    content: `December 10, 2026 | By Jason Lim, REALTOR® | Compass Silicon Valley
+
+What do artificial intelligence, robotics, venture capital, and some of America’s most exclusive residential neighborhoods have in common?
+
+In Silicon Valley, they are all part of an interconnected economic ecosystem.
+
+Over the past two days, I had the opportunity to attend an AI infrastructure summit in San Francisco, explore luxury real estate in Atherton, and enjoy a staycation at Rosewood Sand Hill in Menlo Park.
+
+It was a fascinating reminder of why Silicon Valley remains such a unique place to live, work, invest, and build a future.
+
+AI Infrastructure Summit 2026: Building the Foundation for the Next AI Era
+
+On December 9, I attended the AI Infra Summit at The Midway in San Francisco, connecting with the technology ecosystem surrounding companies such as AMD and Supermicro.
+
+The conversations surrounding AI infrastructure highlighted several important areas:
+
+- Growing demand for AI computing and data center infrastructure
+- GPU cloud providers and the emergence of neoclouds
+- Enterprise AI adoption and intelligent automation
+- Energy, networking, storage, and cooling requirements
+- The infrastructure needed to support increasingly sophisticated AI applications
+
+While much of the public conversation focuses on ChatGPT and generative AI, an enormous ecosystem of hardware, software, engineering, and infrastructure companies is working behind the scenes to make these technologies possible.
+
+Through my own professional background in enterprise technology, I am particularly interested in how these innovations can solve complex business problems, improve productivity, and create new economic opportunities.
+
+Exploring Atherton: Where Technology Meets Luxury Real Estate
+
+My next stop was Atherton, one of Silicon Valley’s most prestigious residential communities.
+
+From contemporary architecture to traditional luxury interiors, Atherton offers a fascinating look at the relationship between wealth creation, architectural design, privacy, and residential real estate.
+
+The properties I explored featured distinctive craftsmanship, elegant interiors, mature landscaping, and creative architectural details.
+
+Silicon Valley’s luxury housing market has long been influenced by entrepreneurship, technology compensation, venture capital, and successful company exits.
+
+As the AI industry matures, it will be interesting to see how the next generation of founders, engineers, executives, and investors influences residential real estate across the Peninsula and South Bay.
+
+An Evening at Rosewood Sand Hill
+
+I ended the day with a staycation at Rosewood Sand Hill, a five-star luxury hotel in Menlo Park, located near the heart of Silicon Valley’s venture capital community.
+
+Between the beautiful holiday decorations, peaceful surroundings, and numerous business professionals and executives, one unexpected sight stood out: a humanoid robot.
+
+Seeing robotics in a luxury hospitality environment was a striking reminder of how technology is beginning to move beyond our computer screens and into the physical world.
+
+Is Physical AI the Next Major Economic Opportunity?
+
+Generative AI has transformed how we interact with information. Physical AI could transform how machines interact with the world around us.
+
+Robotics and intelligent automation could increasingly influence industries such as manufacturing, logistics, healthcare, construction, hospitality, and transportation.
+
+This evolution may create new career opportunities in areas including:
+
+- Robotics engineering and autonomous systems
+- AI software and computer vision
+- Semiconductor and hardware development
+- Data center and infrastructure engineering
+- Robot maintenance, deployment, and integration
+
+At the same time, automation may reshape existing occupations, making adaptability and continuous learning increasingly important.
+
+Silicon Valley is particularly well positioned to participate in this transition because of its concentration of technology companies, research institutions, engineering talent, and venture capital.
+
+What Could This Mean for Bay Area Real Estate?
+
+The relationship between technology and housing is especially important in Silicon Valley.
+
+As AI companies expand and new businesses emerge, several factors are worth watching heading into 2027 and beyond:
+
+Employment and compensation — New AI-related jobs and successful technology companies could support housing demand, although workforce restructuring may create uncertainty for other households.
+
+Startup growth and liquidity events — Future IPOs, acquisitions, and equity compensation could create additional purchasing power.
+
+Limited housing supply — Established communities throughout Silicon Valley continue to face constraints on residential development.
+
+Changing residential preferences — Buyers may increasingly prioritize home offices, energy efficiency, EV charging, smart home technology, and proximity to employment centers.
+
+Communities such as Menlo Park, Palo Alto, Mountain View, Sunnyvale, Santa Clara, Milpitas, and North San Jose could experience these changes in different ways.
+
+AI growth does not guarantee rising home prices. Mortgage rates, affordability, housing inventory, employment stability, and broader economic conditions remain important.
+
+Looking Ahead to 2027
+
+As both a technology professional and a Silicon Valley real estate agent, I believe understanding the local economy is an important part of helping clients make informed real estate decisions.
+
+Whether you are purchasing your first home, upgrading to accommodate a growing family, selling a property, or exploring long-term real estate opportunities, understanding where Silicon Valley’s economy is heading can provide valuable perspective.
+
+The next chapter of Silicon Valley may be shaped not only by artificial intelligence, but also by the physical infrastructure, robotics, and people bringing these innovations into everyday life.
+
+I’m excited to continue following these developments and sharing my insights with the community.
+
+Thinking about buying or selling in Silicon Valley in 2027? Let’s connect.
+
+Jason Lim
+REALTOR® | Compass Silicon Valley
+California DRE #02444964
+🌐 jasonlimrealty.com
+Instagram: @jasonlimrealty
+
+This article reflects personal observations and perspectives on technology and real estate trends and is not a prediction of future property values.`,
+    category: "AI",
+    coverImage: cover("photo-1486406146926-c627a92ad1ab"),
+    publishedAt: "2026-12-10",
+    readingMinutes: 6,
+    tags: [
+      "newsletter",
+      "ai",
+      "ai infrastructure",
+      "atherton",
+      "rosewood sand hill",
+      "physical ai",
+      "robotics",
+      "silicon valley",
+      "luxury real estate",
+      "december 2026",
+    ],
+  },
+  {
     slug: "santa-clara-county-property-tax-prop-13-prop-19-december-2026",
     title:
       "Property Tax Reminder — Prop 13, Prop 8, Prop 19 & What Can Trigger Reassessment",

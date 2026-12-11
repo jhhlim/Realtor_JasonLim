@@ -96,6 +96,10 @@ const hubs = [
     links: [
       { label: "Insights", href: "/blog" },
       {
+        label: "AI infrastructure → luxury RE (Dec 10)",
+        href: "/blog/ai-infrastructure-luxury-real-estate-silicon-valley-future-december-2026",
+      },
+      {
         label: "Property tax / Prop 13 & 19 (Dec 7 newsletter)",
         href: "/blog/santa-clara-county-property-tax-prop-13-prop-19-december-2026",
       },
