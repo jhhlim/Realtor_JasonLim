@@ -3,20 +3,23 @@ import type { ReactNode } from "react";
 type Block =
   | { type: "p"; text: string }
   | { type: "ul"; intro?: string; items: string[] }
-  | { type: "img"; src: string; alt: string };
+  | { type: "img"; src: string; alt: string }
+  | { type: "video"; src: string; alt: string };
 
 const BULLET_RE = /^\s*[•\-\*]\s+/;
-const IMAGE_RE = /^!\[([^\]]*)\]\(([^)]+)\)$/;
+const MEDIA_RE = /^!\[([^\]]*)\]\(([^)]+)\)$/;
+const VIDEO_EXT_RE = /\.(mp4|webm|mov|m4v)(\?.*)?$/i;
 
 function parseBlock(raw: string): Block {
   const trimmed = raw.trim();
-  const imageMatch = trimmed.match(IMAGE_RE);
-  if (imageMatch) {
-    return {
-      type: "img",
-      alt: imageMatch[1] ?? "",
-      src: imageMatch[2] ?? "",
-    };
+  const mediaMatch = trimmed.match(MEDIA_RE);
+  if (mediaMatch) {
+    const alt = mediaMatch[1] ?? "";
+    const src = mediaMatch[2] ?? "";
+    if (VIDEO_EXT_RE.test(src)) {
+      return { type: "video", alt, src };
+    }
+    return { type: "img", alt, src };
   }
 
   const lines = trimmed
@@ -72,6 +75,30 @@ export function BlogContent({ content }: { content: string }) {
                 alt={block.alt}
                 className="h-auto w-full"
               />
+              {block.alt ? (
+                <figcaption className="px-3 py-2 text-xs text-muted-foreground">
+                  {block.alt}
+                </figcaption>
+              ) : null}
+            </figure>
+          );
+        }
+
+        if (block.type === "video") {
+          return (
+            <figure
+              key={`video-${index}`}
+              className="overflow-hidden rounded-2xl border border-border/70 bg-secondary"
+            >
+              <video
+                src={block.src}
+                controls
+                playsInline
+                preload="metadata"
+                className="h-auto w-full bg-black"
+              >
+                Your browser does not support the video tag.
+              </video>
               {block.alt ? (
                 <figcaption className="px-3 py-2 text-xs text-muted-foreground">
                   {block.alt}

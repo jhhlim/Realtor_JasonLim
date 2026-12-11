@@ -24,6 +24,12 @@ AI Infrastructure Summit 2026: Building the Foundation for the Next AI Era
 
 On December 9, I attended the AI Infra Summit at The Midway in San Francisco, connecting with the technology ecosystem surrounding companies such as AMD and Supermicro.
 
+![AI Infra Summit 2026 — Jason Lim at The Midway, San Francisco](/images/blog/ai-infra-luxury-december-2026/ai-infra-summit-jason-backdrop.jpg)
+
+![AI Infra Summit main hall — neon stage and panel seating at The Midway](/images/blog/ai-infra-luxury-december-2026/ai-infra-summit-main-hall.jpg)
+
+![Neoclouds panel: Built for the Frontier — AI Infra Summit, Dec. 9, 2026](/images/blog/ai-infra-luxury-december-2026/ai-infra-summit-neoclouds-panel.jpg)
+
 The conversations surrounding AI infrastructure highlighted several important areas:
 
 - Growing demand for AI computing and data center infrastructure
@@ -31,6 +37,10 @@ The conversations surrounding AI infrastructure highlighted several important ar
 - Enterprise AI adoption and intelligent automation
 - Energy, networking, storage, and cooling requirements
 - The infrastructure needed to support increasingly sophisticated AI applications
+
+![The Yellow Pages of AI Infra — directory of energy, chips, GPU clouds, and inference](/images/blog/ai-infra-luxury-december-2026/ai-infra-summit-yellow-pages-poster.jpg)
+
+![AI Infra Summit rooftop networking lunch overlooking the San Francisco waterfront](/images/blog/ai-infra-luxury-december-2026/ai-infra-summit-rooftop-networking.jpg)
 
 While much of the public conversation focuses on ChatGPT and generative AI, an enormous ecosystem of hardware, software, engineering, and infrastructure companies is working behind the scenes to make these technologies possible.
 
@@ -44,6 +54,12 @@ From contemporary architecture to traditional luxury interiors, Atherton offers 
 
 The properties I explored featured distinctive craftsmanship, elegant interiors, mature landscaping, and creative architectural details.
 
+![Atherton luxury estate — canopy bedroom with crystal lighting and garden views](/images/blog/ai-infra-luxury-december-2026/atherton-luxury-canopy-bedroom.jpg)
+
+![Atherton suite — carved armoire, walk-in closet, and stone fireplace](/images/blog/ai-infra-luxury-december-2026/atherton-suite-armoire-closet.jpg)
+
+![Atherton kitchen detail — trompe-l’oeil refrigerator painted as a bookshelf library](/images/blog/ai-infra-luxury-december-2026/atherton-trompe-loeil-fridge-bookshelf.jpg)
+
 Silicon Valley’s luxury housing market has long been influenced by entrepreneurship, technology compensation, venture capital, and successful company exits.
 
 As the AI industry matures, it will be interesting to see how the next generation of founders, engineers, executives, and investors influences residential real estate across the Peninsula and South Bay.
@@ -52,7 +68,15 @@ An Evening at Rosewood Sand Hill
 
 I ended the day with a staycation at Rosewood Sand Hill, a five-star luxury hotel in Menlo Park, located near the heart of Silicon Valley’s venture capital community.
 
+![Rosewood Sand Hill, Menlo Park — holiday lights reflected in the pool](/images/blog/ai-infra-luxury-december-2026/rosewood-pool-holiday-tree.jpg)
+
+![Rosewood Sand Hill boutique display — Bici Coffee and curated lifestyle retail](/images/blog/ai-infra-luxury-december-2026/rosewood-bici-coffee-display.jpg)
+
 Between the beautiful holiday decorations, peaceful surroundings, and numerous business professionals and executives, one unexpected sight stood out: a humanoid robot.
+
+![Rosewood Sand Hill staycation — humanoid robot beside the hotel cart at night](/images/blog/ai-infra-luxury-december-2026/rosewood-humanoid-robot-cart.jpg)
+
+![Video — humanoid robot at Rosewood Sand Hill, Menlo Park staycation](/videos/blog/ai-infra-luxury-december-2026/rosewood-sand-hill-robot.mp4)
 
 Seeing robotics in a luxury hospitality environment was a striking reminder of how technology is beginning to move beyond our computer screens and into the physical world.
 
@@ -112,9 +136,10 @@ Instagram: @jasonlimrealty
 
 This article reflects personal observations and perspectives on technology and real estate trends and is not a prediction of future property values.`,
     category: "AI",
-    coverImage: cover("photo-1486406146926-c627a92ad1ab"),
+    coverImage:
+      "/images/blog/ai-infra-luxury-december-2026/rosewood-humanoid-robot-cart.jpg",
     publishedAt: "2026-12-10",
-    readingMinutes: 6,
+    readingMinutes: 7,
     tags: [
       "newsletter",
       "ai",
